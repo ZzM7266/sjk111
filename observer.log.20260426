@@ -1,0 +1,665 @@
+[2026-04-26 09:55:16.686098 pid:118027 tid:748df67877c0 ctx:0 INFO: init@init.cpp:201] >> Output configuration 
+Begin dump configuration
+[]
+
+[LOG]
+LOG_CONSOLE_LEVEL=1
+LOG_FILE_LEVEL=5
+LOG_FILE_NAME=observer.log
+
+Finish dump configuration 
+
+[2026-04-26 09:55:16.690030 pid:118027 tid:748df29ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:118] >> [ObLsmBackground] thread started
+[2026-04-26 09:55:16.691398 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:128, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.692473 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:256, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.694380 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:384, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.697587 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:512, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.701588 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:640, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.702737 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:768, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.703894 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:896, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.704610 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1024, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.706412 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1152, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.708394 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1280, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.709237 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1408, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.710461 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1536, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.713081 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1664, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.714674 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1792, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.715397 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1920, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.717714 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2048, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.718407 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2176, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.719134 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2304, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.722185 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2432, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.723419 pid:118027 tid:748df67877c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.723486 pid:118027 tid:748df67877c0 ctx:0 INFO: init@mem_pool.h:197] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:16.723508 pid:118027 tid:748df67877c0 ctx:0 INFO: BufferPoolManager@disk_buffer_pool.cpp:775] >> buffer pool manager init with memory size 20971520, page num: 2560, pool num: 20
+[2026-04-26 09:55:16.723768 pid:118027 tid:748df67877c0 ctx:0 INFO: load_pages@double_write_buffer.cpp:288] >> double write buffer load pages done. page num=0
+[2026-04-26 09:55:16.723947 pid:118027 tid:748df67877c0 ctx:0 INFO: init_meta@db.cpp:353] >> Db meta file not exist. db=sys, file=miniob/db/sys/sys.db
+[2026-04-26 09:55:16.724360 pid:118027 tid:748df67877c0 ctx:0 INFO: open_all_tables@db.cpp:263] >> All table have been opened. num=0
+[2026-04-26 09:55:16.752659 pid:118027 tid:748df67877c0 ctx:0 TRACE: recover@db.cpp:317] >> db recover begin. check_point_lsn=0
+[2026-04-26 09:55:16.753017 pid:118027 tid:748df67877c0 ctx:0 INFO: recover@db.cpp:344] >> Successfully recover db. db=sys checkpoint_lsn=0
+[2026-04-26 09:55:16.753193 pid:118027 tid:748df67877c0 ctx:0 TRACE: set_current_db@session.cpp:56] >> change db to sys
+[2026-04-26 09:55:16.753219 pid:118027 tid:748df67877c0 ctx:0 INFO: init@default_handler.cpp:67] >> Default handler init with miniob success
+[2026-04-26 09:55:16.753298 pid:118027 tid:748df67877c0 ctx:0 INFO: init@init.cpp:216] >> Successfully init utility
+[2026-04-26 09:55:16.753560 pid:118027 tid:748df67877c0 ctx:0 ERROR: start_tcp_server@server.cpp:181] >> bind(): can not bind server socket, Address already in use
+[2026-04-26 09:55:16.753965 pid:118027 tid:748df67877c0 ctx:0 PANIC: serve@server.cpp:258] >> Failed to start network
+[2026-04-26 09:55:49.067062 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: init@init.cpp:201] >> Output configuration 
+Begin dump configuration
+[]
+
+[LOG]
+LOG_CONSOLE_LEVEL=1
+LOG_FILE_LEVEL=5
+LOG_FILE_NAME=observer.log
+
+Finish dump configuration 
+
+[2026-04-26 09:55:49.068044 pid:118331 tid:76afbb74d7c0 ctx:0 WARN: create_db@default_handler.cpp:91] >> Db already exists: sys
+[2026-04-26 09:55:49.070204 pid:118331 tid:76afb79ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:118] >> [ObLsmBackground] thread started
+[2026-04-26 09:55:49.072676 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:128, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.073513 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:256, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.074335 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:384, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.075200 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:512, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.076091 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:640, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.077006 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:768, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.077886 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:896, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.078712 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1024, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.079572 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1152, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.080355 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1280, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.081146 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1408, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.081838 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1536, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.082540 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1664, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.083504 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1792, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.084306 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1920, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.085459 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2048, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.087728 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2176, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.089654 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2304, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.090319 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2432, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.090969 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.091017 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: init@mem_pool.h:197] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:55:49.091030 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: BufferPoolManager@disk_buffer_pool.cpp:775] >> buffer pool manager init with memory size 20971520, page num: 2560, pool num: 20
+[2026-04-26 09:55:49.091184 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: load_pages@double_write_buffer.cpp:288] >> double write buffer load pages done. page num=0
+[2026-04-26 09:55:49.091570 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: init_meta@db.cpp:353] >> Db meta file not exist. db=sys, file=miniob/db/sys/sys.db
+[2026-04-26 09:55:49.092704 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: open_all_tables@db.cpp:263] >> All table have been opened. num=0
+[2026-04-26 09:55:49.098377 pid:118331 tid:76afbb74d7c0 ctx:0 TRACE: recover@db.cpp:317] >> db recover begin. check_point_lsn=0
+[2026-04-26 09:55:49.098541 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: recover@db.cpp:344] >> Successfully recover db. db=sys checkpoint_lsn=0
+[2026-04-26 09:55:49.098671 pid:118331 tid:76afbb74d7c0 ctx:0 TRACE: set_current_db@session.cpp:56] >> change db to sys
+[2026-04-26 09:55:49.098715 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: init@default_handler.cpp:67] >> Default handler init with miniob success
+[2026-04-26 09:55:49.098745 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: init@init.cpp:216] >> Successfully init utility
+[2026-04-26 09:55:49.098972 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: start_tcp_server@server.cpp:192] >> Listen on port 6789
+[2026-04-26 09:55:49.099031 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: start_tcp_server@server.cpp:195] >> Observer start success
+[2026-04-26 09:57:48.986983 pid:118331 tid:76afbb74d7c0 ctx:0 WARN: serve@server.cpp:271] >> [listen socket] poll error. fd = 8, ret = -1, error=Interrupted system call
+[2026-04-26 09:57:48.987336 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 09:57:48.987431 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 09:57:48.987496 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 09:57:48.987642 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 09:57:48.987468 pid:118331 tid:76afb52696c0 ctx:0 INFO: quit_thread_func@main.cpp:156] >> Receive signal: 15
+[2026-04-26 09:57:48.987811 pid:118331 tid:76afb52696c0 ctx:0 INFO: shutdown@server.cpp:299] >> NetServer shutting down
+[2026-04-26 09:57:48.987714 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: serve@server.cpp:293] >> NetServer quit
+[2026-04-26 09:57:48.988455 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: main@main.cpp:203] >> Server stopped
+[2026-04-26 09:57:48.996298 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 09:57:48.997022 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 09:57:48.997146 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 09:57:49.001431 pid:118331 tid:76afb79ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:176] >> [ObLsmBackground] thread exit
+[2026-04-26 09:57:49.199021 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: ~Db@db.cpp:49] >> Db has been closed: sys
+[2026-04-26 09:57:49.213493 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: cleanup@mem_pool.h:223] >> Successfully do cleanup, this->name:BufPool.
+[2026-04-26 09:57:49.213960 pid:118331 tid:76afbb74d7c0 ctx:0 INFO: cleanup_util@init.cpp:230] >> Shutdown Cleanly!
+[2026-04-26 09:58:29.864123 pid:118923 tid:7639442e27c0 ctx:0 INFO: init@init.cpp:201] >> Output configuration 
+Begin dump configuration
+[]
+
+[LOG]
+LOG_CONSOLE_LEVEL=1
+LOG_FILE_LEVEL=5
+LOG_FILE_NAME=observer.log
+
+Finish dump configuration 
+
+[2026-04-26 09:58:29.864604 pid:118923 tid:7639442e27c0 ctx:0 WARN: create_db@default_handler.cpp:91] >> Db already exists: sys
+[2026-04-26 09:58:29.865498 pid:118923 tid:7639405ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:118] >> [ObLsmBackground] thread started
+[2026-04-26 09:58:29.867352 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:128, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.868313 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:256, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.869185 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:384, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.870046 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:512, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.871267 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:640, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.873079 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:768, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.874940 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:896, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.877047 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1024, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.878499 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1152, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.879270 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1280, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.880559 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1408, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.881521 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1536, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.882888 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1664, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.884614 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1792, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.885900 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1920, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.887172 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2048, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.888480 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2176, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.889856 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2304, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.891492 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2432, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.893778 pid:118923 tid:7639442e27c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.894014 pid:118923 tid:7639442e27c0 ctx:0 INFO: init@mem_pool.h:197] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 09:58:29.894052 pid:118923 tid:7639442e27c0 ctx:0 INFO: BufferPoolManager@disk_buffer_pool.cpp:775] >> buffer pool manager init with memory size 20971520, page num: 2560, pool num: 20
+[2026-04-26 09:58:29.894455 pid:118923 tid:7639442e27c0 ctx:0 INFO: load_pages@double_write_buffer.cpp:288] >> double write buffer load pages done. page num=0
+[2026-04-26 09:58:29.894848 pid:118923 tid:7639442e27c0 ctx:0 INFO: init_meta@db.cpp:380] >> Successfully read db meta file. db=sys, file=miniob/db/sys/sys.db, check_point_lsn=0
+[2026-04-26 09:58:29.895713 pid:118923 tid:7639442e27c0 ctx:0 INFO: open_all_tables@db.cpp:263] >> All table have been opened. num=0
+[2026-04-26 09:58:29.903205 pid:118923 tid:7639442e27c0 ctx:0 TRACE: recover@db.cpp:317] >> db recover begin. check_point_lsn=0
+[2026-04-26 09:58:29.903389 pid:118923 tid:7639442e27c0 ctx:0 INFO: recover@db.cpp:344] >> Successfully recover db. db=sys checkpoint_lsn=0
+[2026-04-26 09:58:29.903524 pid:118923 tid:7639442e27c0 ctx:0 TRACE: set_current_db@session.cpp:56] >> change db to sys
+[2026-04-26 09:58:29.903544 pid:118923 tid:7639442e27c0 ctx:0 INFO: init@default_handler.cpp:67] >> Default handler init with miniob success
+[2026-04-26 09:58:29.903574 pid:118923 tid:7639442e27c0 ctx:0 INFO: init@init.cpp:216] >> Successfully init utility
+[2026-04-26 09:58:29.903819 pid:118923 tid:7639442e27c0 ctx:0 INFO: start_tcp_server@server.cpp:192] >> Listen on port 6789
+[2026-04-26 09:58:29.903842 pid:118923 tid:7639442e27c0 ctx:0 INFO: start_tcp_server@server.cpp:195] >> Observer start success
+[2026-04-26 10:00:29.549880 pid:118923 tid:7639442e27c0 ctx:0 WARN: serve@server.cpp:271] >> [listen socket] poll error. fd = 8, ret = -1, error=Interrupted system call
+[2026-04-26 10:00:29.550173 pid:118923 tid:7639442e27c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 10:00:29.550272 pid:118923 tid:7639442e27c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 10:00:29.550342 pid:118923 tid:7639442e27c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 10:00:29.550348 pid:118923 tid:76393de696c0 ctx:0 INFO: quit_thread_func@main.cpp:156] >> Receive signal: 15
+[2026-04-26 10:00:29.550521 pid:118923 tid:76393de696c0 ctx:0 INFO: shutdown@server.cpp:299] >> NetServer shutting down
+[2026-04-26 10:00:29.550420 pid:118923 tid:7639442e27c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 10:00:29.551645 pid:118923 tid:7639442e27c0 ctx:0 INFO: serve@server.cpp:293] >> NetServer quit
+[2026-04-26 10:00:29.551927 pid:118923 tid:7639442e27c0 ctx:0 INFO: main@main.cpp:203] >> Server stopped
+[2026-04-26 10:00:29.560388 pid:118923 tid:7639442e27c0 ctx:0 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:00:29.561151 pid:118923 tid:7639442e27c0 ctx:0 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:00:29.561278 pid:118923 tid:7639442e27c0 ctx:0 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:00:29.566427 pid:118923 tid:7639405ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:176] >> [ObLsmBackground] thread exit
+[2026-04-26 10:00:29.766407 pid:118923 tid:7639442e27c0 ctx:0 INFO: ~Db@db.cpp:49] >> Db has been closed: sys
+[2026-04-26 10:00:29.775875 pid:118923 tid:7639442e27c0 ctx:0 INFO: cleanup@mem_pool.h:223] >> Successfully do cleanup, this->name:BufPool.
+[2026-04-26 10:00:29.776218 pid:118923 tid:7639442e27c0 ctx:0 INFO: cleanup_util@init.cpp:230] >> Shutdown Cleanly!
+[2026-04-26 10:08:18.036541 pid:127522 tid:795be41887c0 ctx:0 INFO: init@init.cpp:201] >> Output configuration 
+Begin dump configuration
+[]
+
+[LOG]
+LOG_CONSOLE_LEVEL=1
+LOG_FILE_LEVEL=5
+LOG_FILE_NAME=observer.log
+
+Finish dump configuration 
+
+[2026-04-26 10:08:18.037597 pid:127522 tid:795be41887c0 ctx:0 WARN: create_db@default_handler.cpp:91] >> Db already exists: sys
+[2026-04-26 10:08:18.039259 pid:127522 tid:795be03ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:118] >> [ObLsmBackground] thread started
+[2026-04-26 10:08:18.041621 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:128, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.042929 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:256, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.044317 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:384, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.045558 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:512, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.047131 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:640, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.048571 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:768, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.049858 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:896, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.051492 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1024, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.053212 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1152, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.055338 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1280, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.056847 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1408, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.058405 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1536, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.059698 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1664, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.060721 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1792, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.061782 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1920, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.062921 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2048, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.063970 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2176, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.064930 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2304, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.065937 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2432, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.067004 pid:127522 tid:795be41887c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.067105 pid:127522 tid:795be41887c0 ctx:0 INFO: init@mem_pool.h:197] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:08:18.067129 pid:127522 tid:795be41887c0 ctx:0 INFO: BufferPoolManager@disk_buffer_pool.cpp:775] >> buffer pool manager init with memory size 20971520, page num: 2560, pool num: 20
+[2026-04-26 10:08:18.067563 pid:127522 tid:795be41887c0 ctx:0 INFO: load_pages@double_write_buffer.cpp:288] >> double write buffer load pages done. page num=0
+[2026-04-26 10:08:18.068031 pid:127522 tid:795be41887c0 ctx:0 INFO: init_meta@db.cpp:380] >> Successfully read db meta file. db=sys, file=miniob/db/sys/sys.db, check_point_lsn=0
+[2026-04-26 10:08:18.069012 pid:127522 tid:795be41887c0 ctx:0 INFO: open_all_tables@db.cpp:263] >> All table have been opened. num=0
+[2026-04-26 10:08:18.083721 pid:127522 tid:795be41887c0 ctx:0 TRACE: recover@db.cpp:317] >> db recover begin. check_point_lsn=0
+[2026-04-26 10:08:18.084031 pid:127522 tid:795be41887c0 ctx:0 INFO: recover@db.cpp:344] >> Successfully recover db. db=sys checkpoint_lsn=0
+[2026-04-26 10:08:18.084235 pid:127522 tid:795be41887c0 ctx:0 TRACE: set_current_db@session.cpp:56] >> change db to sys
+[2026-04-26 10:08:18.084269 pid:127522 tid:795be41887c0 ctx:0 INFO: init@default_handler.cpp:67] >> Default handler init with miniob success
+[2026-04-26 10:08:18.084314 pid:127522 tid:795be41887c0 ctx:0 INFO: init@init.cpp:216] >> Successfully init utility
+[2026-04-26 10:08:18.084520 pid:127522 tid:795be41887c0 ctx:0 INFO: start_tcp_server@server.cpp:192] >> Listen on port 6789
+[2026-04-26 10:08:18.084593 pid:127522 tid:795be41887c0 ctx:0 INFO: start_tcp_server@server.cpp:195] >> Observer start success
+[2026-04-26 10:10:16.541227 pid:127522 tid:795be41887c0 ctx:0 WARN: serve@server.cpp:271] >> [listen socket] poll error. fd = 8, ret = -1, error=Interrupted system call
+[2026-04-26 10:10:16.541493 pid:127522 tid:795bddc696c0 ctx:0 INFO: quit_thread_func@main.cpp:156] >> Receive signal: 15
+[2026-04-26 10:10:16.541498 pid:127522 tid:795be41887c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 10:10:16.541740 pid:127522 tid:795bddc696c0 ctx:0 INFO: shutdown@server.cpp:299] >> NetServer shutting down
+[2026-04-26 10:10:16.541753 pid:127522 tid:795be41887c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 10:10:16.541840 pid:127522 tid:795be41887c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 10:10:16.541887 pid:127522 tid:795be41887c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 10:10:16.541924 pid:127522 tid:795be41887c0 ctx:0 INFO: serve@server.cpp:293] >> NetServer quit
+[2026-04-26 10:10:16.541952 pid:127522 tid:795be41887c0 ctx:0 INFO: main@main.cpp:203] >> Server stopped
+[2026-04-26 10:10:16.547538 pid:127522 tid:795be41887c0 ctx:0 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:10:16.548245 pid:127522 tid:795be41887c0 ctx:0 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:10:16.548347 pid:127522 tid:795be41887c0 ctx:0 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:10:16.550031 pid:127522 tid:795be03ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:176] >> [ObLsmBackground] thread exit
+[2026-04-26 10:10:16.751535 pid:127522 tid:795be41887c0 ctx:0 INFO: ~Db@db.cpp:49] >> Db has been closed: sys
+[2026-04-26 10:10:16.757898 pid:127522 tid:795be41887c0 ctx:0 INFO: cleanup@mem_pool.h:223] >> Successfully do cleanup, this->name:BufPool.
+[2026-04-26 10:10:16.758239 pid:127522 tid:795be41887c0 ctx:0 INFO: cleanup_util@init.cpp:230] >> Shutdown Cleanly!
+[2026-04-26 10:11:31.083458 pid:128566 tid:7806b41067c0 ctx:0 INFO: init@init.cpp:201] >> Output configuration 
+Begin dump configuration
+[]
+
+[LOG]
+LOG_CONSOLE_LEVEL=1
+LOG_FILE_LEVEL=5
+LOG_FILE_NAME=observer.log
+
+[NET]
+port=6789
+
+Finish dump configuration 
+
+[2026-04-26 10:11:31.083919 pid:128566 tid:7806b41067c0 ctx:0 WARN: create_db@default_handler.cpp:91] >> Db already exists: sys
+[2026-04-26 10:11:31.086006 pid:128566 tid:7806b03ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:118] >> [ObLsmBackground] thread started
+[2026-04-26 10:11:31.088308 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:128, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.089496 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:256, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.090623 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:384, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.091728 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:512, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.092860 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:640, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.094019 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:768, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.094994 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:896, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.095937 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1024, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.096933 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1152, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.097883 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1280, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.098771 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1408, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.099642 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1536, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.100568 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1664, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.101836 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1792, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.102867 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1920, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.103779 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2048, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.104891 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2176, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.107543 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2304, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.109615 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2432, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.110543 pid:128566 tid:7806b41067c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.110622 pid:128566 tid:7806b41067c0 ctx:0 INFO: init@mem_pool.h:197] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:11:31.110645 pid:128566 tid:7806b41067c0 ctx:0 INFO: BufferPoolManager@disk_buffer_pool.cpp:775] >> buffer pool manager init with memory size 20971520, page num: 2560, pool num: 20
+[2026-04-26 10:11:31.110810 pid:128566 tid:7806b41067c0 ctx:0 INFO: load_pages@double_write_buffer.cpp:288] >> double write buffer load pages done. page num=0
+[2026-04-26 10:11:31.111048 pid:128566 tid:7806b41067c0 ctx:0 INFO: init_meta@db.cpp:380] >> Successfully read db meta file. db=sys, file=miniob/db/sys/sys.db, check_point_lsn=0
+[2026-04-26 10:11:31.111597 pid:128566 tid:7806b41067c0 ctx:0 INFO: open_all_tables@db.cpp:263] >> All table have been opened. num=0
+[2026-04-26 10:11:31.116468 pid:128566 tid:7806b41067c0 ctx:0 TRACE: recover@db.cpp:317] >> db recover begin. check_point_lsn=0
+[2026-04-26 10:11:31.116645 pid:128566 tid:7806b41067c0 ctx:0 INFO: recover@db.cpp:344] >> Successfully recover db. db=sys checkpoint_lsn=0
+[2026-04-26 10:11:31.116799 pid:128566 tid:7806b41067c0 ctx:0 TRACE: set_current_db@session.cpp:56] >> change db to sys
+[2026-04-26 10:11:31.116866 pid:128566 tid:7806b41067c0 ctx:0 INFO: init@default_handler.cpp:67] >> Default handler init with miniob success
+[2026-04-26 10:11:31.116957 pid:128566 tid:7806b41067c0 ctx:0 INFO: init@init.cpp:216] >> Successfully init utility
+[2026-04-26 10:11:31.117175 pid:128566 tid:7806b41067c0 ctx:0 INFO: start_tcp_server@server.cpp:192] >> Listen on port 6789
+[2026-04-26 10:11:31.117266 pid:128566 tid:7806b41067c0 ctx:0 INFO: start_tcp_server@server.cpp:195] >> Observer start success
+[2026-04-26 10:11:34.088233 pid:128566 tid:7806b41067c0 ctx:0 INFO: accept@server.cpp:127] >> Accepted connection from 127.0.0.1:39584
+
+[2026-04-26 10:11:34.090009 pid:128566 tid:7806adc696c0 ctx:0 INFO: operator()@one_thread_per_connection_thread_handler.cpp:70] >> worker thread start. communicator = 0x50b0000007d0
+[2026-04-26 10:11:34.093411 pid:128566 tid:7806adc696c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=25): create table t1(id int);
+[2026-04-26 10:11:34.094031 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: yylex@lex_sql.l:89] >> CREATE
+[2026-04-26 10:11:34.094273 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: yylex@lex_sql.l:91] >> TABLE
+[2026-04-26 10:11:34.094382 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:11:34.094440 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: yylex@lex_sql.l:130] >> LBRACE
+[2026-04-26 10:11:34.094597 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:11:34.094722 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: yylex@lex_sql.l:111] >> INT_T
+[2026-04-26 10:11:34.094756 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: yylex@lex_sql.l:131] >> RBRACE
+[2026-04-26 10:11:34.094823 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:11:34.095143 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: sql_debug@sql_debug.cpp:51] >> sql debug info: [create table statement: table name t1]
+[2026-04-26 10:11:34.095440 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: create@table.cpp:58] >> Begin to create table miniob/db/sys:t1
+[2026-04-26 10:11:34.095615 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: init@field_meta.cpp:57] >> Init a field with name=id
+[2026-04-26 10:11:34.095721 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: init@table_meta.cpp:103] >> Sussessfully initialized table meta. table id=0, name=t1
+[2026-04-26 10:11:34.096724 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: create_file@disk_buffer_pool.cpp:837] >> Successfully create miniob/db/sys/t1.data.
+[2026-04-26 10:11:34.097272 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: open_file@disk_buffer_pool.cpp:236] >> Successfully open buffer pool file miniob/db/sys/t1.data.
+[2026-04-26 10:11:34.097665 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x199d16 0xee310 0x23168d 0x22bb18 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.098665 pid:128566 tid:7806adc696c0 ctx:504000000390 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7806aeff0808, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:1,page_num:0, xid=504000000390, lbt=0x4d1e0 0x5a5320 0xdc57d 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x199d16 0xee310 0x23168d 0x22bb18 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.098881 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x199d16 0xee310 0x23168d 0x22bb18 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.099028 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: alloc@disk_buffer_pool.cpp:142] >> allocate a new frame. frame=frame id:buffer_pool_id:1,page_num:0, dirty=0, pin=1, lsn=-4702111234474983746, this=0x7806aeff0808
+[2026-04-26 10:11:34.099186 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: allocate_frame@disk_buffer_pool.cpp:712] >> allocate frame 0x7806aeff0808, page num 0, frame=frame id:buffer_pool_id:1,page_num:0, dirty=0, pin=1, lsn=-4702111234474983746, this=0x7806aeff0808
+[2026-04-26 10:11:34.099393 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: load_page@disk_buffer_pool.cpp:760] >> Load page miniob/db/sys/t1.data:0, file_desc:10, frame=frame id:buffer_pool_id:1,page_num:0, dirty=0, pin=1, lsn=0, this=0x7806aeff0808
+[2026-04-26 10:11:34.099557 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: open_file@disk_buffer_pool.cpp:274] >> Successfully open miniob/db/sys/t1.data. file_desc=10, hdr_frame=0x7806aeff0808, file header=pageCount:1, allocatedCount:1
+[2026-04-26 10:11:34.099677 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: open_file@disk_buffer_pool.cpp:865] >> insert buffer pool into fd buffer pools. fd=10, bp=0x50e0000107a0, lbt=0x4d1e0 0x5a5320 0xa86d5 0x38fa5e 0x3910aa 0x199d16 0xee310 0x23168d 0x22bb18 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.099897 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: init_free_pages@record_manager.cpp:564] >> record file handler init free pages done. free page num=0, rc=SUCCESS
+[2026-04-26 10:11:34.099999 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: init@record_manager.cpp:523] >> open record file handle done. rc=SUCCESS
+[2026-04-26 10:11:34.100053 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: create@table.cpp:124] >> Successfully create table miniob/db/sys:t1
+[2026-04-26 10:11:34.100152 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: create_table@db.cpp:175] >> Create table success. table name=t1, table_id:0
+[2026-04-26 10:11:34.100223 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.100330 pid:128566 tid:7806adc696c0 ctx:504000000390 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7806aeff0808, write locker=0, read locker has xid 0? pin=2, frameId=buffer_pool_id:1,page_num:0, xid=504000000390, lbt=0x4d1e0 0x5a5320 0xdc57d 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.100445 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.100645 pid:128566 tid:7806adc696c0 ctx:504000000390 TRACE: add_page@double_write_buffer.cpp:111] >> insert page into double write buffer. buffer_pool_id:1,page_num:0,lsn=0, dwb size:1
+[2026-04-26 10:11:34.100809 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: flush_page_internal@disk_buffer_pool.cpp:564] >> Flush block. file desc=10, frame=frame id:buffer_pool_id:1,page_num:0, dirty=0, pin=2, lsn=0, this=0x7806aeff0808
+[2026-04-26 10:11:34.100951 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x971ad 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.101002 pid:128566 tid:7806adc696c0 ctx:504000000390 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7806aeff0808, write locker=0, read locker has xid? 0, pin=1, frameId=buffer_pool_id:1,page_num:0, xid=504000000390, lbt=0x4d1e0 0x5a5320 0xde804 0x971ad 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.101096 pid:128566 tid:7806adc696c0 ctx:504000000390 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x971ad 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:11:34.101143 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: sync@heap_table_engine.cpp:266] >> Sync table over. table=t1
+[2026-04-26 10:11:34.101160 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: sync@db.cpp:287] >> Successfully sync table db:sys, table:t1.
+[2026-04-26 10:11:34.112315 pid:128566 tid:7806adc696c0 ctx:504000000390 TRACE: write_page@double_write_buffer.cpp:174] >> double write buffer write page. buffer_pool_id:1,page_num:0,lsn=0
+[2026-04-26 10:11:34.112666 pid:128566 tid:7806adc696c0 ctx:504000000390 TRACE: write_page@disk_buffer_pool.cpp:613] >> write_page: buffer_pool_id:1, page_num:0, lsn=0, check_sum=559150982
+[2026-04-26 10:11:34.112760 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:11:34.113416 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:11:34.113546 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:11:34.113633 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: execute@command_executor.cpp:106] >> sync db after ddl. rc=0
+[2026-04-26 10:11:34.113909 pid:128566 tid:7806adc696c0 ctx:504000000390 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:13:29.940651 pid:128566 tid:7806b41067c0 ctx:0 WARN: serve@server.cpp:271] >> [listen socket] poll error. fd = 8, ret = -1, error=Interrupted system call
+[2026-04-26 10:13:29.940844 pid:128566 tid:7806ac7ff6c0 ctx:0 INFO: quit_thread_func@main.cpp:156] >> Receive signal: 15
+[2026-04-26 10:13:29.941133 pid:128566 tid:7806b41067c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 10:13:29.941292 pid:128566 tid:7806ac7ff6c0 ctx:0 INFO: shutdown@server.cpp:299] >> NetServer shutting down
+[2026-04-26 10:13:29.942926 pid:128566 tid:7806adc696c0 ctx:0 INFO: read_event@plain_communicator.cpp:82] >> The peer has been closed 127.0.0.1:39584
+[2026-04-26 10:13:29.943014 pid:128566 tid:7806adc696c0 ctx:0 ERROR: operator()@one_thread_per_connection_thread_handler.cpp:98] >> handle error. rc = IOERR_CLOSE
+[2026-04-26 10:13:29.943070 pid:128566 tid:7806adc696c0 ctx:0 INFO: operator()@one_thread_per_connection_thread_handler.cpp:103] >> worker thread stop. communicator = 0x50b0000007d0
+[2026-04-26 10:13:29.943342 pid:128566 tid:7806adc696c0 ctx:0 INFO: close_connection@one_thread_per_connection_thread_handler.cpp:154] >> close connection. communicator = 0x50b0000007d0
+[2026-04-26 10:13:30.041973 pid:128566 tid:7806b41067c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 10:13:30.042262 pid:128566 tid:7806b41067c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 10:13:30.042306 pid:128566 tid:7806b41067c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 10:13:30.042348 pid:128566 tid:7806b41067c0 ctx:0 INFO: serve@server.cpp:293] >> NetServer quit
+[2026-04-26 10:13:30.042366 pid:128566 tid:7806b41067c0 ctx:0 INFO: main@main.cpp:203] >> Server stopped
+[2026-04-26 10:13:30.042455 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x115e65 0x11160f 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.042574 pid:128566 tid:7806b41067c0 ctx:0 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7806aeff0808, write locker=0, read locker has xid 0? pin=2, frameId=buffer_pool_id:1,page_num:0, xid=7806b41067c0, lbt=0x4d1e0 0x5a5320 0xdc57d 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x115e65 0x11160f 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.042670 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x115e65 0x11160f 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.042868 pid:128566 tid:7806b41067c0 ctx:0 TRACE: add_page@double_write_buffer.cpp:111] >> insert page into double write buffer. buffer_pool_id:1,page_num:0,lsn=0, dwb size:1
+[2026-04-26 10:13:30.042954 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: flush_page_internal@disk_buffer_pool.cpp:564] >> Flush block. file desc=10, frame=frame id:buffer_pool_id:1,page_num:0, dirty=0, pin=2, lsn=0, this=0x7806aeff0808
+[2026-04-26 10:13:30.043063 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x971ad 0x38eaff 0x1a079c 0xf5504 0x115e65 0x11160f 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.043095 pid:128566 tid:7806b41067c0 ctx:0 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7806aeff0808, write locker=0, read locker has xid? 0, pin=1, frameId=buffer_pool_id:1,page_num:0, xid=7806b41067c0, lbt=0x4d1e0 0x5a5320 0xde804 0x971ad 0x38eaff 0x1a079c 0xf5504 0x115e65 0x11160f 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.043223 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x971ad 0x38eaff 0x1a079c 0xf5504 0x115e65 0x11160f 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.043267 pid:128566 tid:7806b41067c0 ctx:0 INFO: sync@heap_table_engine.cpp:266] >> Sync table over. table=t1
+[2026-04-26 10:13:30.043303 pid:128566 tid:7806b41067c0 ctx:0 INFO: sync@db.cpp:287] >> Successfully sync table db:sys, table:t1.
+[2026-04-26 10:13:30.048715 pid:128566 tid:7806b41067c0 ctx:0 TRACE: write_page@double_write_buffer.cpp:174] >> double write buffer write page. buffer_pool_id:1,page_num:0,lsn=0
+[2026-04-26 10:13:30.048929 pid:128566 tid:7806b41067c0 ctx:0 TRACE: write_page@disk_buffer_pool.cpp:613] >> write_page: buffer_pool_id:1, page_num:0, lsn=0, check_sum=559150982
+[2026-04-26 10:13:30.049045 pid:128566 tid:7806b41067c0 ctx:0 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:13:30.049407 pid:128566 tid:7806b41067c0 ctx:0 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:13:30.049466 pid:128566 tid:7806b41067c0 ctx:0 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:13:30.049558 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.049675 pid:128566 tid:7806b41067c0 ctx:0 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7806aeff0808, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:1,page_num:0, xid=7806b41067c0, lbt=0x4d1e0 0x5a5320 0xde804 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.049790 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.049864 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.049909 pid:128566 tid:7806b41067c0 ctx:0 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7806aeff0808, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:1,page_num:0, xid=7806b41067c0, lbt=0x4d1e0 0x5a5320 0xdc57d 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.049994 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.050071 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: purge_frame@disk_buffer_pool.cpp:490] >> Successfully purge frame =0x7806aeff0808, page 0 frame_id=buffer_pool_id:1,page_num:0
+[2026-04-26 10:13:30.050205 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.050292 pid:128566 tid:7806b41067c0 ctx:0 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7806aeff0808, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:1,page_num:-1, xid=7806b41067c0, lbt=0x4d1e0 0x5a5320 0xde804 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.050364 pid:128566 tid:7806b41067c0 ctx:0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7806aeff2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xe5142 0x1116f3 0x10ee7b 0x10eefe 0x15305 0x171b7 0x17a31 0xd32a 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:30.050454 pid:128566 tid:7806b41067c0 ctx:0 INFO: clear_pages@double_write_buffer.cpp:211] >> clear pages in double write buffer. file name=miniob/db/sys/t1.data, page count=0
+[2026-04-26 10:13:30.050529 pid:128566 tid:7806b41067c0 ctx:0 INFO: close_file@disk_buffer_pool.cpp:307] >> Successfully close file 10:miniob/db/sys/t1.data.
+[2026-04-26 10:13:30.050636 pid:128566 tid:7806b41067c0 ctx:0 INFO: ~DiskBufferPool@disk_buffer_pool.cpp:226] >> disk buffer pool exit
+[2026-04-26 10:13:30.050698 pid:128566 tid:7806b41067c0 ctx:0 INFO: ~HeapTableEngine@heap_table_engine.cpp:37] >> Table has been closed: t1
+[2026-04-26 10:13:30.053982 pid:128566 tid:7806b03ff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:176] >> [ObLsmBackground] thread exit
+[2026-04-26 10:13:30.252320 pid:128566 tid:7806b41067c0 ctx:0 INFO: ~Db@db.cpp:49] >> Db has been closed: sys
+[2026-04-26 10:13:30.258836 pid:128566 tid:7806b41067c0 ctx:0 INFO: cleanup@mem_pool.h:223] >> Successfully do cleanup, this->name:BufPool.
+[2026-04-26 10:13:30.259184 pid:128566 tid:7806b41067c0 ctx:0 INFO: cleanup_util@init.cpp:230] >> Shutdown Cleanly!
+[2026-04-26 10:13:39.381682 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: init@init.cpp:201] >> Output configuration 
+Begin dump configuration
+[]
+
+[LOG]
+LOG_CONSOLE_LEVEL=1
+LOG_FILE_LEVEL=5
+LOG_FILE_NAME=observer.log
+
+[NET]
+port=6789
+
+Finish dump configuration 
+
+[2026-04-26 10:13:39.382055 pid:129013 tid:7a73dfb197c0 ctx:0 WARN: create_db@default_handler.cpp:91] >> Db already exists: sys
+[2026-04-26 10:13:39.383151 pid:129013 tid:7a73dbdff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:118] >> [ObLsmBackground] thread started
+[2026-04-26 10:13:39.385591 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:128, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.386607 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:256, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.387692 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:384, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.388786 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:512, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.389993 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:640, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.390839 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:768, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.391625 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:896, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.392744 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1024, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.393698 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1152, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.394430 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1280, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.395155 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1408, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.395933 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1536, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.397075 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1664, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.397795 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1792, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.398440 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:1920, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.399452 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2048, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.400139 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2176, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.400771 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2304, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.401338 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2432, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.401919 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: extend@mem_pool.h:251] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.401975 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: init@mem_pool.h:197] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2026-04-26 10:13:39.401994 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: BufferPoolManager@disk_buffer_pool.cpp:775] >> buffer pool manager init with memory size 20971520, page num: 2560, pool num: 20
+[2026-04-26 10:13:39.402243 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: load_pages@double_write_buffer.cpp:288] >> double write buffer load pages done. page num=1
+[2026-04-26 10:13:39.402500 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: init_meta@db.cpp:380] >> Successfully read db meta file. db=sys, file=miniob/db/sys/sys.db, check_point_lsn=0
+[2026-04-26 10:13:39.403518 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: init@field_meta.cpp:57] >> Init a field with name=id
+[2026-04-26 10:13:39.403765 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: open_file@disk_buffer_pool.cpp:236] >> Successfully open buffer pool file miniob/db/sys/t1.data.
+[2026-04-26 10:13:39.403917 pid:129013 tid:7a73dfb197c0 ctx:0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x19d2a0 0xf27c2 0xeb3e9 0x1141f9 0x110233 0x14a74 0x15e9d 0xcb37 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:39.404405 pid:129013 tid:7a73dfb197c0 ctx:0 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f0808, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:1,page_num:0, xid=7a73dfb197c0, lbt=0x4d1e0 0x5a5320 0xdc57d 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x19d2a0 0xf27c2 0xeb3e9 0x1141f9 0x110233 0x14a74 0x15e9d 0xcb37 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:39.404531 pid:129013 tid:7a73dfb197c0 ctx:0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x19d2a0 0xf27c2 0xeb3e9 0x1141f9 0x110233 0x14a74 0x15e9d 0xcb37 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:39.404622 pid:129013 tid:7a73dfb197c0 ctx:0 DEBUG: alloc@disk_buffer_pool.cpp:142] >> allocate a new frame. frame=frame id:buffer_pool_id:1,page_num:0, dirty=0, pin=1, lsn=-4702111234474983746, this=0x7a73da9f0808
+[2026-04-26 10:13:39.404775 pid:129013 tid:7a73dfb197c0 ctx:0 DEBUG: allocate_frame@disk_buffer_pool.cpp:712] >> allocate frame 0x7a73da9f0808, page num 0, frame=frame id:buffer_pool_id:1,page_num:0, dirty=0, pin=1, lsn=-4702111234474983746, this=0x7a73da9f0808
+[2026-04-26 10:13:39.404901 pid:129013 tid:7a73dfb197c0 ctx:0 TRACE: read_page@double_write_buffer.cpp:187] >> double write buffer read page success. bp id=1, page_num:0, lsn:0
+[2026-04-26 10:13:39.404962 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: open_file@disk_buffer_pool.cpp:274] >> Successfully open miniob/db/sys/t1.data. file_desc=8, hdr_frame=0x7a73da9f0808, file header=pageCount:1, allocatedCount:1
+[2026-04-26 10:13:39.405074 pid:129013 tid:7a73dfb197c0 ctx:0 DEBUG: open_file@disk_buffer_pool.cpp:865] >> insert buffer pool into fd buffer pools. fd=8, bp=0x50e000000ba0, lbt=0x4d1e0 0x5a5320 0xa86d5 0x38fa5e 0x3910aa 0x19d2a0 0xf27c2 0xeb3e9 0x1141f9 0x110233 0x14a74 0x15e9d 0xcb37 0x21ca 0x228b 0x99a5
+[2026-04-26 10:13:39.405201 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: init_free_pages@record_manager.cpp:564] >> record file handler init free pages done. free page num=0, rc=SUCCESS
+[2026-04-26 10:13:39.405412 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: init@record_manager.cpp:523] >> open record file handle done. rc=SUCCESS
+[2026-04-26 10:13:39.405551 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: open_all_tables@db.cpp:260] >> Open table: t1, file: t1.table
+[2026-04-26 10:13:39.405613 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: open_all_tables@db.cpp:263] >> All table have been opened. num=1
+[2026-04-26 10:13:39.410396 pid:129013 tid:7a73dfb197c0 ctx:0 TRACE: write_page@double_write_buffer.cpp:167] >> double write buffer write page invalid. buffer_pool_id:1,page_num:0,lsn=0
+[2026-04-26 10:13:39.410550 pid:129013 tid:7a73dfb197c0 ctx:0 TRACE: recover@db.cpp:317] >> db recover begin. check_point_lsn=0
+[2026-04-26 10:13:39.410618 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: recover@db.cpp:344] >> Successfully recover db. db=sys checkpoint_lsn=0
+[2026-04-26 10:13:39.410740 pid:129013 tid:7a73dfb197c0 ctx:0 TRACE: set_current_db@session.cpp:56] >> change db to sys
+[2026-04-26 10:13:39.410794 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: init@default_handler.cpp:67] >> Default handler init with miniob success
+[2026-04-26 10:13:39.410825 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: init@init.cpp:216] >> Successfully init utility
+[2026-04-26 10:13:39.410985 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: start_tcp_server@server.cpp:192] >> Listen on port 6789
+[2026-04-26 10:13:39.411052 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: start_tcp_server@server.cpp:195] >> Observer start success
+[2026-04-26 10:13:40.388056 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: accept@server.cpp:127] >> Accepted connection from 127.0.0.1:34003
+
+[2026-04-26 10:13:40.389396 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: operator()@one_thread_per_connection_thread_handler.cpp:70] >> worker thread start. communicator = 0x50b000000ca0
+[2026-04-26 10:13:42.395420 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: accept@server.cpp:127] >> Accepted connection from 127.0.0.1:32481
+
+[2026-04-26 10:13:42.396177 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: operator()@one_thread_per_connection_thread_handler.cpp:70] >> worker thread start. communicator = 0x50b000000e00
+[2026-04-26 10:13:42.400348 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=25): create table t1(id int);
+[2026-04-26 10:13:42.400825 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:89] >> CREATE
+[2026-04-26 10:13:42.400925 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:91] >> TABLE
+[2026-04-26 10:13:42.401007 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:13:42.401036 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:130] >> LBRACE
+[2026-04-26 10:13:42.401185 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:13:42.401229 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:111] >> INT_T
+[2026-04-26 10:13:42.401252 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:131] >> RBRACE
+[2026-04-26 10:13:42.401334 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:13:42.401711 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: sql_debug@sql_debug.cpp:51] >> sql debug info: [create table statement: table name t1]
+[2026-04-26 10:13:42.401859 pid:129013 tid:7a73d81f56c0 ctx:504000000550 WARN: create_table@db.cpp:158] >> t1 has been opened before.
+[2026-04-26 10:13:42.402107 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: handle_sql@sql_task_handler.cpp:86] >> failed to do execute. rc=SCHEMA_TABLE_EXIST
+[2026-04-26 10:13:42.402361 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: handle_event@sql_task_handler.cpp:39] >> failed to handle sql. rc=SCHEMA_TABLE_EXIST
+[2026-04-26 10:13:42.402572 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:13:42.403121 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=26): insert into t1 values(1);
+[2026-04-26 10:13:42.403260 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:102] >> INSERT
+[2026-04-26 10:13:42.403287 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:103] >> INTO
+[2026-04-26 10:13:42.403331 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:13:42.403347 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:104] >> VALUES
+[2026-04-26 10:13:42.403356 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:130] >> LBRACE
+[2026-04-26 10:13:42.403367 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:81] >> NUMBER
+[2026-04-26 10:13:42.403410 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:131] >> RBRACE
+[2026-04-26 10:13:42.403450 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:13:42.404076 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: generate_physical_plan@optimize_stage.cpp:97] >> use tuple iterator
+[2026-04-26 10:13:42.404849 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x80c95 0x9e87e 0x8db30 0x18460a 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.405205 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f2898, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xdc57d 0x80c95 0x9e87e 0x8db30 0x18460a 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.405443 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x80c95 0x9e87e 0x8db30 0x18460a 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.405587 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: alloc@disk_buffer_pool.cpp:142] >> allocate a new frame. frame=frame id:buffer_pool_id:1,page_num:1, dirty=0, pin=1, lsn=0, this=0x7a73da9f2898
+[2026-04-26 10:13:42.405761 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: allocate_frame@disk_buffer_pool.cpp:712] >> allocate frame 0x7a73da9f2898, page num 1, frame=frame id:buffer_pool_id:1,page_num:1, dirty=0, pin=1, lsn=0, this=0x7a73da9f2898
+[2026-04-26 10:13:42.405919 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: allocate_page@disk_buffer_pool.cpp:408] >> allocate new page by extending bufferpool. buffer_pool_id=1, pageNum=1, pin=1
+[2026-04-26 10:13:42.406264 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: add_page@double_write_buffer.cpp:111] >> insert page into double write buffer. buffer_pool_id:1,page_num:1,lsn=0, dwb size:1
+[2026-04-26 10:13:42.406378 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: flush_page_internal@disk_buffer_pool.cpp:564] >> Flush block. file desc=8, frame=frame id:buffer_pool_id:1,page_num:1, dirty=0, pin=1, lsn=0, this=0x7a73da9f2898
+[2026-04-26 10:13:42.406504 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x7ef82 0x7ed23 0x89eab 0x16aa6e 0x16d965 0x184f85 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.406578 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f2898, write locker=0, read locker has xid 0? pin=2, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xdc57d 0x7ef82 0x7ed23 0x89eab 0x16aa6e 0x16d965 0x184f85 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.406659 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x7ef82 0x7ed23 0x89eab 0x16aa6e 0x16d965 0x184f85 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.406727 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: get_internal@disk_buffer_pool.cpp:118] >> got a frame. frame=frame id:buffer_pool_id:1,page_num:1, dirty=0, pin=2, lsn=0, this=0x7a73da9f2898
+[2026-04-26 10:13:42.406802 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xcb546 0xcb213 0x16b289 0x16d965 0x184f85 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.406846 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xcdac7 0xcb213 0x16b289 0x16d965 0x184f85 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.406875 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: write_latch@frame.cpp:82] >> frame write lock success.this=0x7a73da9f2898, pin=2, frameId=buffer_pool_id:1,page_num:1, write locker=504000000550(recursive=1), xid=504000000550, lbt=0x4d1e0 0x5a5320 0xce2ec 0xcb213 0x16b289 0x16d965 0x184f85 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.406935 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: init@record_manager.cpp:132] >> Successfully init page_num 1.
+[2026-04-26 10:13:42.406988 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x1857ce 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407022 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f2898, write locker=504000000550, read locker has xid? 0, pin=1, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xde804 0x1857ce 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407116 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x1857ce 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407202 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xceccf 0xce9fd 0x1740fc 0x16a027 0x194295 0x1942b4 0x169115 0x168f45 0x1858b4 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407274 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: write_unlatch@frame.cpp:105] >> frame write unlock success. this=0x7a73da9f2898, pin=1, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xd1853 0xce9fd 0x1740fc 0x16a027 0x194295 0x1942b4 0x169115 0x168f45 0x1858b4 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407375 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xd1af6 0xce9fd 0x1740fc 0x16a027 0x194295 0x1942b4 0x169115 0x168f45 0x1858b4 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407480 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x915c2 0x174161 0x16a027 0x194295 0x1942b4 0x169115 0x168f45 0x1858b4 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407527 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f2898, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xde804 0x915c2 0x174161 0x16a027 0x194295 0x1942b4 0x169115 0x168f45 0x1858b4 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407632 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x915c2 0x174161 0x16a027 0x194295 0x1942b4 0x169115 0x168f45 0x1858b4 0x3803e5 0x19df9b 0x1c0c65 0x26dbdc 0x3918a 0x2248ff 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.407847 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:13:42.408146 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=18): select * from t1;
+[2026-04-26 10:13:42.408261 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:97] >> SELECT
+[2026-04-26 10:13:42.408309 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:99] >> FROM
+[2026-04-26 10:13:42.408388 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:13:42.408424 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:13:42.408857 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: generate_physical_plan@optimize_stage.cpp:97] >> use tuple iterator
+[2026-04-26 10:13:42.408983 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: create_plan@physical_plan_generator.cpp:188] >> use table scan
+[2026-04-26 10:13:42.409032 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: create_plan@physical_plan_generator.cpp:241] >> create a project physical operator
+[2026-04-26 10:13:42.409274 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x7ef82 0x7ed23 0x89eab 0x16aa6e 0x49c262 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.409370 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f2898, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xdc57d 0x7ef82 0x7ed23 0x89eab 0x16aa6e 0x49c262 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.409455 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x7ef82 0x7ed23 0x89eab 0x16aa6e 0x49c262 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.409523 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: get_internal@disk_buffer_pool.cpp:118] >> got a frame. frame=frame id:buffer_pool_id:1,page_num:1, dirty=1, pin=1, lsn=0, this=0x7a73da9f2898
+[2026-04-26 10:13:42.409602 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xd1f92 0xd1c83 0x16b24c 0x49c262 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.409646 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xd4262 0xd1c83 0x16b24c 0x49c262 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.409674 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xd42bf 0xd1c83 0x16b24c 0x49c262 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.409710 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: read_latch@frame.cpp:139] >> frame read lock success.this=0x7a73da9f2898, pin=1, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, recursive=1, lbt=0x4d1e0 0x5a5320 0xd4a88 0xd1c83 0x16b24c 0x49c262 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.409776 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xd4cf9 0xd1c83 0x16b24c 0x49c262 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.409814 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: init@record_manager.cpp:132] >> Successfully init page_num 1.
+[2026-04-26 10:13:42.409893 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: next@table_scan_physical_operator.cpp:37] >> got a record. rid=PageNum:1, SlotNum:0
+[2026-04-26 10:13:42.410005 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: sql_debug@sql_debug.cpp:51] >> sql debug info: [get a tuple: 1]
+[2026-04-26 10:13:42.410120 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xd89f4 0xd86d9 0x1740c5 0x49caf6 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.410207 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdaf72 0xd86d9 0x1740c5 0x49caf6 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.410261 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: read_unlatch@frame.cpp:204] >> frame read unlock success.this=0x7a73da9f2898, pin=1, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xdb705 0xd86d9 0x1740c5 0x49caf6 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.410337 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x915c2 0x174161 0x49caf6 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.410399 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f2898, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xde804 0x915c2 0x174161 0x49caf6 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.410491 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x915c2 0x174161 0x49caf6 0x49d8fc 0x282e96 0x27a118 0x3a56c 0x228d8b 0x2263b3 0x223449 0x2d677 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.410670 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:13:42.411141 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=15): drop table t1;
+[2026-04-26 10:13:42.412017 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:90] >> DROP
+[2026-04-26 10:13:42.412066 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:91] >> TABLE
+[2026-04-26 10:13:42.412089 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:13:42.412146 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:13:42.412790 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.413025 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f0808, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:1,page_num:0, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xde804 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.413541 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.413695 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.413816 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f2898, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:1,page_num:1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xdc57d 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.413947 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.414088 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.414180 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f0808, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:1,page_num:0, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xdc57d 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.414287 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.414470 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: add_page@double_write_buffer.cpp:103] >> [cache hit]add page into double write buffer. buffer_pool_id:1,page_num:1,lsn=0, dwb size=1
+[2026-04-26 10:13:42.414625 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: flush_page_internal@disk_buffer_pool.cpp:564] >> Flush block. file desc=8, frame=frame id:buffer_pool_id:1,page_num:1, dirty=0, pin=1, lsn=0, this=0x7a73da9f2898
+[2026-04-26 10:13:42.414796 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: purge_frame@disk_buffer_pool.cpp:490] >> Successfully purge frame =0x7a73da9f2898, page 1 frame_id=buffer_pool_id:1,page_num:1
+[2026-04-26 10:13:42.414887 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.414961 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f2898, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:1,page_num:-1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xde804 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.415058 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f48b8, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.415224 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: add_page@double_write_buffer.cpp:111] >> insert page into double write buffer. buffer_pool_id:1,page_num:0,lsn=0, dwb size:2
+[2026-04-26 10:13:42.415305 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: flush_page_internal@disk_buffer_pool.cpp:564] >> Flush block. file desc=8, frame=frame id:buffer_pool_id:1,page_num:0, dirty=0, pin=1, lsn=0, this=0x7a73da9f0808
+[2026-04-26 10:13:42.415336 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: purge_frame@disk_buffer_pool.cpp:490] >> Successfully purge frame =0x7a73da9f0808, page 0 frame_id=buffer_pool_id:1,page_num:0
+[2026-04-26 10:13:42.415360 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f2828, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.416128 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f0808, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:1,page_num:-1, xid=504000000550, lbt=0x4d1e0 0x5a5320 0xde804 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.416241 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f2828, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:13:42.416357 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: clear_pages@double_write_buffer.cpp:211] >> clear pages in double write buffer. file name=miniob/db/sys/t1.data, page count=2
+[2026-04-26 10:13:42.416460 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: write_page@disk_buffer_pool.cpp:613] >> write_page: buffer_pool_id:1, page_num:0, lsn=0, check_sum=1651439760
+[2026-04-26 10:13:42.416501 pid:129013 tid:7a73d81f56c0 ctx:504000000550 TRACE: write_page@disk_buffer_pool.cpp:613] >> write_page: buffer_pool_id:1, page_num:1, lsn=0, check_sum=52415210
+[2026-04-26 10:13:42.416540 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: close_file@disk_buffer_pool.cpp:307] >> Successfully close file 8:miniob/db/sys/t1.data.
+[2026-04-26 10:13:42.416606 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: ~DiskBufferPool@disk_buffer_pool.cpp:226] >> disk buffer pool exit
+[2026-04-26 10:13:42.416683 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: ~HeapTableEngine@heap_table_engine.cpp:37] >> Table has been closed: t1
+[2026-04-26 10:13:42.416979 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: drop_table@db.cpp:224] >> Drop table success: t1
+[2026-04-26 10:13:42.430874 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:13:42.431759 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:13:42.431871 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:13:42.437767 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:13:42.438526 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:13:42.438841 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:13:42.438916 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: execute@command_executor.cpp:106] >> sync db after ddl. rc=0
+[2026-04-26 10:13:42.439103 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:13:42.439703 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=13): show tables;
+[2026-04-26 10:13:42.439826 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:95] >> SHOW
+[2026-04-26 10:13:42.439847 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:92] >> TABLES
+[2026-04-26 10:13:42.439877 pid:129013 tid:7a73d81f56c0 ctx:504000000550 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:13:42.440073 pid:129013 tid:7a73d81f56c0 ctx:504000000550 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:13:42.440458 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: read_event@plain_communicator.cpp:82] >> The peer has been closed 127.0.0.1:32481
+[2026-04-26 10:13:42.440541 pid:129013 tid:7a73d81f56c0 ctx:0 ERROR: operator()@one_thread_per_connection_thread_handler.cpp:98] >> handle error. rc = IOERR_CLOSE
+[2026-04-26 10:13:42.440580 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: operator()@one_thread_per_connection_thread_handler.cpp:103] >> worker thread stop. communicator = 0x50b000000e00
+[2026-04-26 10:13:42.440867 pid:129013 tid:7a73d81f56c0 ctx:0 INFO: close_connection@one_thread_per_connection_thread_handler.cpp:154] >> close connection. communicator = 0x50b000000e00
+[2026-04-26 10:14:13.288732 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=27): create table test(id int);
+[2026-04-26 10:14:13.289616 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:89] >> CREATE
+[2026-04-26 10:14:13.289794 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:91] >> TABLE
+[2026-04-26 10:14:13.289852 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:14:13.289871 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:130] >> LBRACE
+[2026-04-26 10:14:13.289917 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:14:13.289936 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:111] >> INT_T
+[2026-04-26 10:14:13.289959 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:131] >> RBRACE
+[2026-04-26 10:14:13.290007 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:14:13.290296 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: sql_debug@sql_debug.cpp:51] >> sql debug info: [create table statement: table name test]
+[2026-04-26 10:14:13.290658 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: create@table.cpp:58] >> Begin to create table miniob/db/sys:test
+[2026-04-26 10:14:13.290920 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: init@field_meta.cpp:57] >> Init a field with name=id
+[2026-04-26 10:14:13.290993 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: init@table_meta.cpp:103] >> Sussessfully initialized table meta. table id=1, name=test
+[2026-04-26 10:14:13.291938 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: create_file@disk_buffer_pool.cpp:837] >> Successfully create miniob/db/sys/test.data.
+[2026-04-26 10:14:13.292214 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: open_file@disk_buffer_pool.cpp:236] >> Successfully open buffer pool file miniob/db/sys/test.data.
+[2026-04-26 10:14:13.292420 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x199d16 0xee310 0x23168d 0x22bb18 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.292650 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f4928, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:2,page_num:0, xid=5040000004d0, lbt=0x4d1e0 0x5a5320 0xdc57d 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x199d16 0xee310 0x23168d 0x22bb18 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.292893 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x80c95 0x9e87e 0x85c73 0xa73c3 0x38fa5e 0x3910aa 0x199d16 0xee310 0x23168d 0x22bb18 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.293026 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: alloc@disk_buffer_pool.cpp:142] >> allocate a new frame. frame=frame id:buffer_pool_id:2,page_num:0, dirty=0, pin=1, lsn=0, this=0x7a73da9f4928
+[2026-04-26 10:14:13.293133 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: allocate_frame@disk_buffer_pool.cpp:712] >> allocate frame 0x7a73da9f4928, page num 0, frame=frame id:buffer_pool_id:2,page_num:0, dirty=0, pin=1, lsn=0, this=0x7a73da9f4928
+[2026-04-26 10:14:13.293361 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: load_page@disk_buffer_pool.cpp:760] >> Load page miniob/db/sys/test.data:0, file_desc:11, frame=frame id:buffer_pool_id:2,page_num:0, dirty=0, pin=1, lsn=0, this=0x7a73da9f4928
+[2026-04-26 10:14:13.293568 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: open_file@disk_buffer_pool.cpp:274] >> Successfully open miniob/db/sys/test.data. file_desc=11, hdr_frame=0x7a73da9f4928, file header=pageCount:1, allocatedCount:1
+[2026-04-26 10:14:13.293707 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: open_file@disk_buffer_pool.cpp:865] >> insert buffer pool into fd buffer pools. fd=11, bp=0x50e0000107a0, lbt=0x4d1e0 0x5a5320 0xa86d5 0x38fa5e 0x3910aa 0x199d16 0xee310 0x23168d 0x22bb18 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.293861 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: init_free_pages@record_manager.cpp:564] >> record file handler init free pages done. free page num=0, rc=SUCCESS
+[2026-04-26 10:14:13.293986 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: init@record_manager.cpp:523] >> open record file handle done. rc=SUCCESS
+[2026-04-26 10:14:13.294259 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: create@table.cpp:124] >> Successfully create table miniob/db/sys:test
+[2026-04-26 10:14:13.294405 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: create_table@db.cpp:175] >> Create table success. table name=test, table_id:1
+[2026-04-26 10:14:13.294587 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.294855 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f4928, write locker=0, read locker has xid 0? pin=2, frameId=buffer_pool_id:2,page_num:0, xid=5040000004d0, lbt=0x4d1e0 0x5a5320 0xdc57d 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.295308 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x970bf 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.295626 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: add_page@double_write_buffer.cpp:111] >> insert page into double write buffer. buffer_pool_id:2,page_num:0,lsn=0, dwb size:1
+[2026-04-26 10:14:13.295779 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: flush_page_internal@disk_buffer_pool.cpp:564] >> Flush block. file desc=11, frame=frame id:buffer_pool_id:2,page_num:0, dirty=0, pin=2, lsn=0, this=0x7a73da9f4928
+[2026-04-26 10:14:13.295922 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x971ad 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.296023 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f4928, write locker=0, read locker has xid? 0, pin=1, frameId=buffer_pool_id:2,page_num:0, xid=5040000004d0, lbt=0x4d1e0 0x5a5320 0xde804 0x971ad 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.296127 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x971ad 0x38eaff 0x1a079c 0xf5504 0x22c827 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:13.296193 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: sync@heap_table_engine.cpp:266] >> Sync table over. table=test
+[2026-04-26 10:14:13.296262 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: sync@db.cpp:287] >> Successfully sync table db:sys, table:test.
+[2026-04-26 10:14:13.305874 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: write_page@double_write_buffer.cpp:174] >> double write buffer write page. buffer_pool_id:2,page_num:0,lsn=0
+[2026-04-26 10:14:13.306256 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: write_page@disk_buffer_pool.cpp:613] >> write_page: buffer_pool_id:2, page_num:0, lsn=0, check_sum=1957618318
+[2026-04-26 10:14:13.306368 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:14:13.307062 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:14:13.307320 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:14:13.307451 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: execute@command_executor.cpp:106] >> sync db after ddl. rc=0
+[2026-04-26 10:14:13.307894 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:14:18.336720 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=17): drop table test;
+[2026-04-26 10:14:18.337204 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:90] >> DROP
+[2026-04-26 10:14:18.337251 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:91] >> TABLE
+[2026-04-26 10:14:18.337296 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:14:18.337351 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:14:18.337610 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.338143 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f4928, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:2,page_num:0, xid=5040000004d0, lbt=0x4d1e0 0x5a5320 0xde804 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.338410 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x87bd5 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.338519 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xdbe43 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.338618 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: pin@frame.cpp:218] >> after frame pin. this=0x7a73da9f4928, write locker=0, read locker has xid 0? pin=1, frameId=buffer_pool_id:2,page_num:0, xid=5040000004d0, lbt=0x4d1e0 0x5a5320 0xdc57d 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.338727 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xdc82a 0x82f78 0xac0ab 0xabc0a 0xab6c6 0xb70a3 0xb19ba 0x8318d 0x9370c 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.338825 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: purge_frame@disk_buffer_pool.cpp:490] >> Successfully purge frame =0x7a73da9f4928, page 0 frame_id=buffer_pool_id:2,page_num:0
+[2026-04-26 10:14:18.338907 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: lock@mutex.cpp:266] >> debug lock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x5848b7 0xe188b 0xde080 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.339041 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: unpin@frame.cpp:236] >> after frame unpin. this=0x7a73da9f4928, write locker=0, read locker has xid? 0, pin=0, frameId=buffer_pool_id:2,page_num:-1, xid=5040000004d0, lbt=0x4d1e0 0x5a5320 0xde804 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.339132 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: unlock@mutex.cpp:273] >> debug unlock 0x7a73da9f6948, lbt=0x4d1e0 0x5a5320 0x585149 0xe18ce 0xe0cf1 0x82d56 0x81989 0x931ce 0x937c7 0x87be4 0x37f6c6 0x38014e 0x1a1a7d 0x1a0fb3 0x19437d 0xf10bc 0x234840 0x22bcb8 0x37615 0x301e5 0x2cdec 0x217119 0x21dccb 0x21dca4 0x21dc30 0x21dbea 0x21dba5 0x21db46 0x21db16 0x21daf6 0x4fdb4 0x28a42 0x74aa4 0x101c6c
+[2026-04-26 10:14:18.339243 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: clear_pages@double_write_buffer.cpp:211] >> clear pages in double write buffer. file name=miniob/db/sys/test.data, page count=0
+[2026-04-26 10:14:18.339287 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: close_file@disk_buffer_pool.cpp:307] >> Successfully close file 11:miniob/db/sys/test.data.
+[2026-04-26 10:14:18.339345 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: ~DiskBufferPool@disk_buffer_pool.cpp:226] >> disk buffer pool exit
+[2026-04-26 10:14:18.339370 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: ~HeapTableEngine@heap_table_engine.cpp:37] >> Table has been closed: test
+[2026-04-26 10:14:18.339603 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: drop_table@db.cpp:224] >> Drop table success: test
+[2026-04-26 10:14:18.348077 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:14:18.348568 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:14:18.348707 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:14:18.356142 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:14:18.356790 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:14:18.356957 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:14:18.356995 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: execute@command_executor.cpp:106] >> sync db after ddl. rc=0
+[2026-04-26 10:14:18.357401 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:14:23.277048 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: read_event@plain_communicator.cpp:89] >> receive command(size=20): select * from test;
+[2026-04-26 10:14:23.277425 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:97] >> SELECT
+[2026-04-26 10:14:23.277480 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:99] >> FROM
+[2026-04-26 10:14:23.277573 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:129] >> ID
+[2026-04-26 10:14:23.277641 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 DEBUG: yylex@lex_sql.l:84] >> SEMICOLON
+[2026-04-26 10:14:23.277809 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 WARN: create@select_stmt.cpp:55] >> no such table. db=sys, table_name=test
+[2026-04-26 10:14:23.277879 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 WARN: handle_request@resolve_stage.cpp:50] >> failed to create stmt. rc=25:SCHEMA_TABLE_NOT_EXIST
+[2026-04-26 10:14:23.277939 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: handle_sql@sql_task_handler.cpp:74] >> failed to do resolve. rc=SCHEMA_TABLE_NOT_EXIST
+[2026-04-26 10:14:23.277973 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 TRACE: handle_event@sql_task_handler.cpp:39] >> failed to handle sql. rc=SCHEMA_TABLE_NOT_EXIST
+[2026-04-26 10:14:23.278135 pid:129013 tid:7a73d94ff6c0 ctx:5040000004d0 INFO: handle_event@sql_task_handler.cpp:46] >> write result return SUCCESS
+[2026-04-26 10:14:28.494058 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: read_event@plain_communicator.cpp:82] >> The peer has been closed 127.0.0.1:34003
+[2026-04-26 10:14:28.494529 pid:129013 tid:7a73d94ff6c0 ctx:0 ERROR: operator()@one_thread_per_connection_thread_handler.cpp:98] >> handle error. rc = IOERR_CLOSE
+[2026-04-26 10:14:28.494752 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: operator()@one_thread_per_connection_thread_handler.cpp:103] >> worker thread stop. communicator = 0x50b000000ca0
+[2026-04-26 10:14:28.495308 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: close_connection@one_thread_per_connection_thread_handler.cpp:154] >> close connection. communicator = 0x50b000000ca0
+[2026-04-26 10:15:39.334649 pid:129013 tid:7a73dfb197c0 ctx:0 WARN: serve@server.cpp:271] >> [listen socket] poll error. fd = 9, ret = -1, error=Interrupted system call
+[2026-04-26 10:15:39.334996 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: quit_thread_func@main.cpp:156] >> Receive signal: 15
+[2026-04-26 10:15:39.335059 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 10:15:39.335302 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 10:15:39.335528 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:170] >> begin to await stop one thread per connection thread handler
+[2026-04-26 10:15:39.335656 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: await_stop@one_thread_per_connection_thread_handler.cpp:174] >> end to await stop one thread per connection thread handler
+[2026-04-26 10:15:39.335425 pid:129013 tid:7a73d94ff6c0 ctx:0 INFO: shutdown@server.cpp:299] >> NetServer shutting down
+[2026-04-26 10:15:39.335899 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: serve@server.cpp:293] >> NetServer quit
+[2026-04-26 10:15:39.336190 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: main@main.cpp:203] >> Server stopped
+[2026-04-26 10:15:39.344010 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: sync@db.cpp:292] >> double write buffer flush pages ret=SUCCESS
+[2026-04-26 10:15:39.344773 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: flush_meta@db.cpp:425] >> Successfully write db meta file. db=sys, file=miniob/db/sys/sys.db.tmp, check_point_lsn=0
+[2026-04-26 10:15:39.344864 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: sync@db.cpp:311] >> Successfully sync db. db=sys
+[2026-04-26 10:15:39.345829 pid:129013 tid:7a73dbdff6c0 ctx:0 INFO: thread_func@thread_pool_executor.cpp:176] >> [ObLsmBackground] thread exit
+[2026-04-26 10:15:39.545684 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: ~Db@db.cpp:49] >> Db has been closed: sys
+[2026-04-26 10:15:39.558164 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: cleanup@mem_pool.h:223] >> Successfully do cleanup, this->name:BufPool.
+[2026-04-26 10:15:39.558601 pid:129013 tid:7a73dfb197c0 ctx:0 INFO: cleanup_util@init.cpp:230] >> Shutdown Cleanly!

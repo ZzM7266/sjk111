@@ -1,0 +1,76 @@
+### 2026-04-26 10:13:42.397
+create table t1(id int);
+### 2026-04-26 10:13:42.402
+insert into t1 values(1);
+### 2026-04-26 10:13:42.410
+drop table t1;
+### 2026-04-26 10:13:42.439
+show tables;
+### 2026-04-26 10:13:42.440
+exit
+### 2026-05-12 14:40:13.196
+show tables
+### 2026-05-12 15:04:29.290
+ select * from t1;
+### 2026-05-12 15:19:29.568
+INSERT INTO t1 VALUES(3, 'c');
+### 2026-05-12 15:26:20.655
+insert into t1 values (1, 'test');
+### 2026-05-12 15:26:48.848
+insert into t1 values (1, 'test');
+### 2026-05-12 15:37:48.140
+update t1;
+### 2026-05-12 15:38:12.917
+rm -rf miniob/db/sys/t1.*
+### 2026-05-12 15:40:42.917
+cd /mnt/d/miniobrm -rf miniob/db/sys/t1.*
+### 2026-05-12 15:41:17.158
+create table t1(id int, name int);
+### 2026-05-12 15:41:34.916
+create table twww1(id int, name int);
+### 2026-05-12 15:42:07.520
+DROP TABLE t1;
+### 2026-05-12 15:42:55.520
+create table t1(id int, name varchar(10));
+### 2026-05-12 15:43:18.210
+create table t1(id int, name char(10));
+### 2026-05-12 15:48:47.922
+insert into t1 values(1, 'a');
+### 2026-05-12 15:53:44.317
+insert into t1 values(1,'a');
+### 2026-05-12 16:27:03.102
+CREATE TABLE t1(id INT, name CHAR(10));
+### 2026-05-12 16:38:05.356
+SELECT * FROM t1;
+### 2026-05-12 16:38:19.802
+insert into t1 values(1, 'test');
+### 2026-05-12 16:39:30.676
+sync;
+### 2026-05-12 16:49:17.392
+SELECT * FROM t1
+### 2026-05-12 18:03:24.584
+select * from t1;
+### 2026-05-12 18:03:46.848
+show tables
+### 2026-05-12 18:04:13.413
+CREATE TABLE t1 (id INT);
+### 2026-05-12 18:04:35.772
+INSERT INTO t1 VALUES (1);
+### 2026-05-12 18:04:57.268
+SYNC;
+### 2026-05-12 18:08:14.594
+CREATE TABLE t_wide(id INT, data CHAR(8100));
+### 2026-05-12 18:08:51.392
+CREATE TABLE t_normal(id INT);
+### 2026-05-12 18:24:27.294
+CREATE TABLE t_normal(id INT)；
+### 2026-05-12 18:25:12.124
+DROP TABLE t_normal;
+### 2026-05-12 18:25:21.690
+CREATE TABLE t_normal(id INT);
+### 2026-05-12 18:25:52.297
+cd /mnt/d/miniob
+### 2026-05-12 18:27:31.172
+INSERT INTO t_normal VALUES(1);
+### 2026-05-12 18:31:16.726
+INSERT INTO t_normal VALUES(2);
